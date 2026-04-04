@@ -22,7 +22,7 @@ def create_recommendation_node(retriever):
     def recommendation_analysis(state) -> dict:
         user_prompt = f"""
             Fundamental Analysis: {state['fundamental_analysis']}
-            Sentiment Analysis: {state['sentiment_analysis']}
+            Sentiment Analysis: {state['sentimental_analysis']}
             
             Return ONLY a valid JSON object with exactly these fields:
             {{
