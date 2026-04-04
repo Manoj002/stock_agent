@@ -1,0 +1,14 @@
+.env
+
+chroma_db/
+chroma_db/doc_hashes.json
+*.db
+*.db-shm
+*.db-wal
+
+checkpoints.db
+__pycache__/
+*.pyc
+*.pyo
+
+RIL-Integrated-Annual-Report-2024-25.pdf
